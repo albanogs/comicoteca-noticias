@@ -1,6 +1,36 @@
 {
- "upd": "2026-12-09T21:20:28Z",
+ "upd": "2026-12-10T14:35:11Z",
  "items": [
+  {
+   "id": "zn-znseries-celeste-de-diego-san-jose",
+   "tit": "#ZNSeries – Celeste, de Diego San José",
+   "d": "2026-12-10T13:00:45Z",
+   "url": "https://www.zonanegativa.com/znseries-celeste-de-diego-san-jose/",
+   "res": "Analizamos las dos temporadas de Celeste, estupenda serie creada por Diego San José para Movistar que protagoniza Carmen Machi.",
+   "cat": "cine",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/Celeste_dest.jpg"
+  },
+  {
+   "id": "zn-boletin-marvel-347",
+   "tit": "Boletín Marvel #347",
+   "d": "2026-12-10T11:00:47Z",
+   "url": "https://www.zonanegativa.com/boletin-marvel-347/",
+   "res": "¡El Universo Marvel pondrá fin a Masacre en una miniserie! ¡El manga Spider-Man: Fake Red tendrá una secuela! ¡Rob Liefeld cree que Jim Lee volverá a Marvel para dibujar X-Men! Y más en nuestro repaso semanal a las noticias Marvel USA",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/Boletin-Marvel-347-Imagen-destacada.jpg"
+  },
+  {
+   "id": "zn-zncine-las-noticias-de-la-semana-1-diciembre-2026",
+   "tit": "#ZNCine – Las noticias de la semana #1 diciembre 2026",
+   "d": "2026-12-09T22:32:20Z",
+   "url": "https://www.zonanegativa.com/zncine-las-noticias-de-la-semana-1-diciembre-2026/",
+   "res": "Lo más destacado de la actualidad del cine y la televisión esta semana: Avengers: Doomsday, Dune Parte 3, The Simpsons vs. The Future, Samural de ojos azules, Vought Rising y mucho más.",
+   "cat": "cine",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/beyond5.jpg"
+  },
   {
    "id": "zn-superman-unlimited-14",
    "tit": "Superman Unlimited 14",
