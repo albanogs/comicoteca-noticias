@@ -1,6 +1,46 @@
 {
- "upd": "2026-12-10T14:35:11Z",
+ "upd": "2026-12-11T07:40:10Z",
  "items": [
+  {
+   "id": "se-muestra-el-videojuego-de-iron-man",
+   "tit": "Se muestra el videojuego de Iron Man",
+   "d": "2026-12-10T22:57:03Z",
+   "url": "https://www.tomosygrapas.com/se-muestra-el-videojuego-de-iron-man/",
+   "res": "Tras varios años de silencio y con molestas filtraciones de por medio, el videojuego de Iron Man por fin se ha mostrado en un espectacular tráiler.",
+   "cat": "noticias",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/Banner-Iron-Man.jpg"
+  },
+  {
+   "id": "gerry-duggan-vuelve-a-los-villanos-de-batman",
+   "tit": "Gerry Duggan vuelve a los villanos de Batman",
+   "d": "2026-12-10T22:39:53Z",
+   "url": "https://www.tomosygrapas.com/gerry-duggan-vuelve-a-los-villanos-de-batman/",
+   "res": "Desde DC han anunciado Batman: Rogue’s Gallery, una miniserie de seis números escrita por Gerry Duggan y dibujada por Jonathan Case que convertirá al antiguo villano Crazy Quilt en protagonista absoluto de una historia que estará muy alejad",
+   "cat": "noticias",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/Banner-Batman.jpg"
+  },
+  {
+   "id": "zn-xxv-salon-del-comic-de-zaragoza-2026",
+   "tit": "XXV Salón del Cómic de Zaragoza 2026",
+   "d": "2026-12-10T19:00:55Z",
+   "url": "https://www.zonanegativa.com/xxv-salon-del-comic-de-zaragoza-2026/",
+   "res": "El Salón del Cómic de Zaragoza celebra su 25.ª edición del 11 al 13 de diciembre de 2026.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/DESTACADA-Salon-Zaragoza2.jpg"
+  },
+  {
+   "id": "primer-vistazo-dic-1-casos-pendientes-perros-atados-cofre-zelda-manga-barcelona",
+   "tit": "PRIMER VISTAZO Dic #1 | Casos Pendientes | Perros Atados | Cofre Zelda | Manga Barcelona",
+   "d": "2026-12-10T16:54:23Z",
+   "url": "https://www.tomosygrapas.com/primer-vistazo-dic-1-casos-pendientes-perros-atados-cofre-zelda-manga-barcelona/",
+   "res": "Regresamos tras una semanita de parón con un nuevo Primer Vistazo a todos los nuevos lanzamientos de Comic y Manga. Hoy además, es una ocasión muy especial ya que pasan por aquí nuestros primeros comics: Casos Pendientes, junto al aluvión d",
+   "cat": "video",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/PRIMER-VISTAZO-ENE-1-2026.png"
+  },
   {
    "id": "zn-znseries-celeste-de-diego-san-jose",
    "tit": "#ZNSeries – Celeste, de Diego San José",
