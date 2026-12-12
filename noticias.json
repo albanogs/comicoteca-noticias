@@ -1,6 +1,46 @@
 {
- "upd": "2026-12-11T07:40:10Z",
+ "upd": "2026-12-12T02:35:53Z",
  "items": [
+  {
+   "id": "zn-servicio-informativo-del-comic-independiente-usa-681",
+   "tit": "Servicio Informativo del Cómic Independiente USA #681",
+   "d": "2026-12-11T17:00:04Z",
+   "url": "https://www.zonanegativa.com/servicio-informativo-del-comic-independiente-usa-681/",
+   "res": "Nuevas series en IDW, Mad Cave o Vault, para empezar bien el año, y otras noticias del cómic independiente USA en nuestro informativo semanal",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/notis-indie-681.jpg"
+  },
+  {
+   "id": "grant-morrison-prepara-nuevos-comics",
+   "tit": "Grant Morrison prepara nuevos cómics",
+   "d": "2026-12-11T15:30:59Z",
+   "url": "https://www.tomosygrapas.com/grant-morrison-prepara-nuevos-comics/",
+   "res": "Después de varios años centrado en proyectos audiovisuales y bastante alejado de las viñetas, Grant Morrison ha confirmado su regreso al mundo del cómic con un nuevo trabajo secreto para Marvel.",
+   "cat": "noticias",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/BANNER-MORRISON.png"
+  },
+  {
+   "id": "zn-creature-corps-1-curt-pires-jok",
+   "tit": "Creature Corps #1, de Curt Pires y Jok",
+   "d": "2026-12-11T11:00:28Z",
+   "url": "https://www.zonanegativa.com/creature-corps-1-curt-pires-jok/",
+   "res": "Curt Pires y Jok lanzan Creature Corps, una serie que cruza el combate de criaturas, el negocio del deporte y la sátira tecnológica, con un campeón retirado que vuelve a la arena para salvar a su madre.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/Creature_Corps-01-destacada.jpg"
+  },
+  {
+   "id": "zn-american-paranoia-arde-hollywood-arde",
+   "tit": "American Paranoia. ¡Arde, Hollywood, arde!, de Hervé Bourhis y Lucas Varela",
+   "d": "2026-12-11T09:00:09Z",
+   "url": "https://www.zonanegativa.com/american-paranoia-arde-hollywood-arde/",
+   "res": "En la segunda entrega de American Paranoia Hervé Bourhis y Lucas Varela vuelven a escarbar en la parte más turbia del sueño americano en clave noir. Edita @LaCupulaComic.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/american-paranoia-2-destacada.jpg"
+  },
   {
    "id": "se-muestra-el-videojuego-de-iron-man",
    "tit": "Se muestra el videojuego de Iron Man",
