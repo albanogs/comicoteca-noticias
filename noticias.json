@@ -1,6 +1,36 @@
 {
- "upd": "2026-12-18T12:59:16Z",
+ "upd": "2026-12-18T19:49:50Z",
  "items": [
+  {
+   "id": "zn-servicio-informativo-del-comic-independiente-usa-682",
+   "tit": "Servicio Informativo del Cómic Independiente USA #682",
+   "d": "2026-12-18T17:01:53Z",
+   "url": "https://www.zonanegativa.com/servicio-informativo-del-comic-independiente-usa-682/",
+   "res": "Secuela de La Momia, adaptación de Crazy Taxi, los abogados se rifan Archie y más actualidad del cómic indie norteamericano",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/notis-viernes-de-doom-destacada.jpg"
+  },
+  {
+   "id": "zn-recordando-a-frank-miller",
+   "tit": "Recordando a Frank Miller",
+   "d": "2026-12-18T15:00:42Z",
+   "url": "https://www.zonanegativa.com/recordando-a-frank-miller/",
+   "res": "Desde Zona Negativa, recordamos a Frank Miller hablando de alguno de sus comics más conocidos",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/FrankMillerDestacada.jpg"
+  },
+  {
+   "id": "zn-magazine-dc-frank-miller",
+   "tit": "Magazine DC – pequeño tributo a Frank Miller  – Diciembre 2026",
+   "d": "2026-12-18T13:00:41Z",
+   "url": "https://www.zonanegativa.com/magazine-dc-frank-miller/",
+   "res": "Final de año y último Magazine DC. Rendimos un pequeño homenaje a Frank Miller.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/destacada-fm.jpg"
+  },
   {
    "id": "zn-la-reina-de-otono-de-borja-gonzalez",
    "tit": "La reina de otoño, de Borja González",
