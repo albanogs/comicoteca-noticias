@@ -1,6 +1,26 @@
 {
- "upd": "2026-12-20T19:25:14Z",
+ "upd": "2026-12-21T10:51:38Z",
  "items": [
+  {
+   "id": "zn-spawn-misery",
+   "tit": "Spawn: Misery, de Todd McFarlane y Szymon Kudranski",
+   "d": "2026-12-21T09:00:27Z",
+   "url": "https://www.zonanegativa.com/spawn-misery/",
+   "res": "Reseñamos Misery, uno de los recientes spin-offs del universo Spawn de Todd McFarlane.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/Spawn-Misery-imagen-destacada.jpg"
+  },
+  {
+   "id": "zn-novedades-anime-otono-2026",
+   "tit": "Novedades Anime – Otoño 2026",
+   "d": "2026-12-21T07:00:49Z",
+   "url": "https://www.zonanegativa.com/novedades-anime-otono-2026/",
+   "res": "Presentación de las novedades anime de la última temporada del año, a disfrutar y a animarse.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/estrenos-anime-otonho-2026.jpg"
+  },
   {
    "id": "zn-iron-man-2-lgd-168",
    "tit": "Iron Man 2 (LGD 168)",
