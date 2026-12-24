@@ -1,6 +1,26 @@
 {
- "upd": "2026-12-23T19:07:21Z",
+ "upd": "2026-12-24T10:39:17Z",
  "items": [
+  {
+   "id": "zn-detonacion-de-miguel-vila",
+   "tit": "Detonación, de Miguel Vila",
+   "d": "2026-12-24T09:00:55Z",
+   "url": "https://www.zonanegativa.com/detonacion-de-miguel-vila/",
+   "res": "Centramos la mirada en Detonación, la cuarta obra como autor completo de Miguel Vila. La edita La Cúpula.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/MV-Detonacion-HOME02b.jpg"
+  },
+  {
+   "id": "zn-mike-carey-y-jason-aaron-invitados-al-celsius-232",
+   "tit": "Mike Carey y Jason Aaron invitados al Celsius 232",
+   "d": "2026-12-24T07:42:46Z",
+   "url": "https://www.zonanegativa.com/mike-carey-y-jason-aaron-invitados-al-celsius-232/",
+   "res": "Empiezan los anuncios del festival literario @festivalcelsius que siempre tiene un hueco para el cómic, y este año ya se han confirmado dos autores de primera línea.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2019/07/Celsius-232-Aviles.jpg"
+  },
   {
    "id": "zn-hogar-dulce-hogar-de-ida-chiaki",
    "tit": "Hogar, dulce hogar de IDA Chiaki",
