@@ -1,6 +1,76 @@
 {
- "upd": "2026-12-29T17:23:23Z",
+ "upd": "2026-12-30T17:08:00Z",
  "items": [
+  {
+   "id": "novedades-moztros-febrero-2027",
+   "tit": "Novedades Moztros Febrero 2027",
+   "d": "2026-12-30T17:02:16Z",
+   "url": "https://www.tomosygrapas.com/novedades-moztros-febrero-2027/",
+   "res": "Ya tenemos disponible en PDF el catálogo al completo con todos los lanzamientos que nos tienen preparados desde Moztros para Febero de 2027.",
+   "cat": "noticias",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/Banner-Moztros.jpg"
+  },
+  {
+   "id": "zn-solicits-marvel-14-las-grapas-de-marzo-2027",
+   "tit": "Solicits Marvel #14 Las Grapas de Marzo 2027",
+   "d": "2026-12-30T15:00:49Z",
+   "url": "https://www.zonanegativa.com/solicits-marvel-14-las-grapas-de-marzo-2027/",
+   "res": "Nos adentramos en la primavera para echar el último vistazo del año al futuro marvelita.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/solicits_marzo_destacada.jpg"
+  },
+  {
+   "id": "avance-del-plan-editorial-de-yermo-ediciones-para-2027",
+   "tit": "Avance del Plan Editorial de Yermo Ediciones para 2027",
+   "d": "2026-12-30T12:56:29Z",
+   "url": "https://www.tomosygrapas.com/avance-del-plan-editorial-de-yermo-ediciones-para-2027/",
+   "res": "Yermo Ediciones adelanta sus planes editoriales para la primera mitad de 2027 con un catálogo repleto de fantasía, aventuras, historia y ciencia ficción, en el que destacan nuevas series, esperadas continuaciones y grandes nombres del cómic",
+   "cat": "noticias",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/YERMO-2027-3.png"
+  },
+  {
+   "id": "nuevos-detalles-del-green-lantern-de-jason-aaron-y-tirso",
+   "tit": "Nuevos detalles del Green Lantern de Jason Aaron y Tirso",
+   "d": "2026-12-30T11:43:33Z",
+   "url": "https://www.tomosygrapas.com/nuevos-detalles-del-green-lantern-de-jason-aaron-y-tirso/",
+   "res": "Conocemos nuevos detalles de Green Lantern: The Dying of the Light, el nuevo Black Label de Jason Aaron y Tirso Cons.",
+   "cat": "noticias",
+   "src": "Tomos y Grapas",
+   "img": "https://www.tomosygrapas.com/wp-content/uploads/2026/12/Banner-Green-Lantern.jpg"
+  },
+  {
+   "id": "zn-la-mancha-1",
+   "tit": "La Mancha #1, de Christopher Sebela, Ibrahim Moustafa y Brad Simpson",
+   "d": "2026-12-30T11:00:48Z",
+   "url": "https://www.zonanegativa.com/la-mancha-1/",
+   "res": "En un lugar de los USA han publicado un cómic llamado La Mancha, con un Don Quijote que aniquila a sus enemigos y una Dulcinea que patea culos. Aquí os dejamos la reseña.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/La-Mancha-1-USA-Destacada.jpg"
+  },
+  {
+   "id": "zn-el-sinsentido-de-manu-larcenet",
+   "tit": "El sinsentido, de Manu Larcenet",
+   "d": "2026-12-30T09:00:03Z",
+   "url": "https://www.zonanegativa.com/el-sinsentido-de-manu-larcenet/",
+   "res": "El sinsentido es un cómic enorme de un Manu Larcenet en estado de gracia. Uno de los grandes cómics de este año a punto de acabar.",
+   "cat": "noticias",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/el-sinsentido-destacada.jpg"
+  },
+  {
+   "id": "zn-znpodcast-372-avengers-doomsday",
+   "tit": "ZNPodcast #372 – Avengers: Doomsday",
+   "d": "2026-12-30T07:00:43Z",
+   "url": "https://www.zonanegativa.com/znpodcast-372-avengers-doomsday/",
+   "res": "Oyentes del Podcast, reuníos para escuchar este programa que se encarga de analizar la última película de los Vengadores (Avengers: Doomsday)",
+   "cat": "podcast",
+   "src": "Zona Negativa",
+   "img": "https://www.zonanegativa.com/imagenes/2026/12/ZN372_Doomsday_web.jpg"
+  },
   {
    "id": "plan-editorial-dc-comics-panini-2027-vuelve-vertigo-el-dominio-absolute-y-liada-de-formatos",
    "tit": "PLAN EDITORIAL DC COMICS Panini 2027 | Vuelve VERTIGO, el Dominio Absolute y liada de formatos",
